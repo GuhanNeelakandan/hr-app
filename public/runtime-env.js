@@ -1,0 +1,1 @@
+window.__RUNTIME_CONFIG__ = {"NODE_ENV":"development","SERVICE_BASE_URL":"http://hr1.vaalai.in:8000"};

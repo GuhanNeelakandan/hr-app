@@ -1,0 +1,59 @@
+/* ###### 3.9 Forms ###### */
+
+.form-control {
+  height: $az-height-base;
+  margin-bottom: 10px;
+  @include border-radius(0);
+
+  &:focus {
+    border-color: $gray-500;
+    box-shadow: none;
+  }
+}
+
+.custom-file,
+.custom-file-input,
+.custom-file-label {
+  height: $az-height-base;
+}
+
+.custom-file-label {
+  &,&::after {
+    line-height: 1.8;
+    border-radius: 0;
+  }
+
+  &::after { height: auto; }
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 5px;
+  color: $gray-700;
+}
+.input-group-prepend,
+.input-group-append {
+  .input-group-text {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+}
+.form-group {
+  margin-bottom: 1rem;
+  label {
+    margin-bottom: .5rem;
+  }
+  .form-text  {
+    margin-bottom: .5rem;
+  }
+}
+
+.input-group {
+  .input-group-prepend,
+  .input-group-append {
+    .input-group-text {
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+    }
+  }
+}

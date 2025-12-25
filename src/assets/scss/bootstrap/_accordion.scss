@@ -1,0 +1,85 @@
+/* ###### 3.1 Accordion ###### */
+
+.accordion {
+  .accordion-item {
+    .card {
+      border-width: 0;
+  
+      + .card { margin-top: 1px; }
+    }
+  
+    .accordion-header {
+      padding: 0;
+      background-color: transparent;
+      font-weight: 500;
+  
+      button {
+        width: 100%;
+        text-align: left;
+        padding: 14px 20px;
+        color: $gray-900;
+        position: relative;
+        font-weight: 500;
+        font-size: 14px;
+        background-color: $gray-100;
+  
+        &:hover,
+        &:focus {
+          color: $gray-900;
+        }
+  
+        &.collapsed {
+          color: $gray-700;
+          background-color: $gray-200;
+          border-bottom-color: transparent;
+  
+          &:hover,
+          &:focus {
+            color: $gray-900;
+            background-color: $gray-300;
+          }
+        }
+      }
+    }
+  
+    .accordion-body {
+      padding: 15px 20px 20px;
+      background-color: $gray-100;
+      transition: none;
+    }
+    
+  }
+  &.accordion-dark {
+    .accordion-header {
+  
+      button {
+        color: $white;
+        background-color: $dark;
+  
+        &:hover,
+        &:focus {
+          color: $white;
+          background-color: $dark;
+        }
+  
+        &.collapsed {
+          color: $white;
+          background-color: $dark;
+          border-bottom-color: transparent;
+  
+          &:hover,
+          &:focus {
+            color: $white;
+            background-color: $dark;
+          }
+        }
+      }
+    }
+    .accordion-body {
+      background-color: $dark;
+      color: $white;
+    }
+  }
+  
+}
+
